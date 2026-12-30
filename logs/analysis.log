@@ -18053,3 +18053,136 @@
 =======================================================
 2026-12-30 05:53:03,558 INFO 全部完成！v6.0
 2026-12-30 05:53:03,558 INFO =======================================================
+2026-12-31 07:43:50,720 INFO =======================================================
+2026-12-31 07:43:50,721 INFO 台股智能分析系統 v6.0 啟動（飆股基因 + 自我學習 + 產業鏈）
+2026-12-31 07:43:51,227 INFO SQLite 初始化完成
+2026-12-31 07:43:51,227 INFO 台灣現在時間：2026-12-31 07:43:51
+2026-12-31 07:43:51,227 INFO 今天星期四
+2026-12-31 07:43:52,275 INFO [MarketCalendar] 取得 29 個休市日
+2026-12-31 07:43:52,792 INFO 今日 2026-12-31 台股開市，開始執行
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 00905 成本=13.59 數量=2張 = 2.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 00922 成本=21.77 數量=1張 = 1.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2027 成本=40.85 數量=2張 = 2.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2308 成本=1330.0 數量=36股 = 0.0360張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2330 成本=1455.0 數量=50股 = 0.0500張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2363 成本=62.9 數量=3張 = 3.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2406 成本=36.65 數量=1張 = 1.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2516 成本=22.9 數量=1張 = 1.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2609 成本=63.0 數量=460股 = 0.4600張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2610 成本=0.1 數量=1315股 = 1.3150張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2881 成本=84.5 數量=1035股 = 1.0350張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 2886 成本=0.59 數量=20張 = 20.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 3040 成本=39.8 數量=1張 = 1.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 5534 成本=52.8 數量=1693股 = 1.6930張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 6443 成本=42.7 數量=1張 = 1.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 8422 成本=29.5 數量=3張 = 3.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 5548 成本=26.5 數量=319股 = 0.3190張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 6407 成本=30.9 數量=1張 = 1.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 6618 成本=26.5 數量=1張 = 1.0000張
+2026-12-31 07:43:52,885 INFO [Portfolio] 載入 0050 成本=73.05 數量=3317股 = 3.3170張
+2026-12-31 07:43:52,885 WARNING   [Portfolio] 略過：代號格式錯誤：最後更新
+2026-12-31 07:43:52,890 INFO [Portfolio] 成功載入 20 支持倉，略過 1 筆錯誤
+2026-12-31 07:43:52,890 INFO 庫存載入：20 支持倉
+2026-12-31 07:43:52,912 INFO 擷取：當日股價量
+2026-12-31 07:43:52,913 INFO 擷取：三大法人
+2026-12-31 07:43:52,914 INFO 擷取：融資融券
+2026-12-31 07:43:52,914 INFO 擷取：分點進出
+2026-12-31 07:43:54,501 ERROR [institutional] 失敗：Expecting value: line 1 column 1 (char 0)
+2026-12-31 07:43:54,502 INFO 擷取：財報資料（TWSE 免費版）
+2026-12-31 07:43:54,616 INFO [margin] 原始欄位：['股票代號', '股票名稱', '融資買進', '融資賣出', '融資現金償還', '融資前日餘額', '融資今日餘額', '融資限額', '融券買進', '融券賣出', '融券現券償還', '融券前日餘額', '融券今日餘額', '融券限額', '資券互抵', '註記']
+2026-12-31 07:43:54,636 INFO [price_volume] 原始欄位：['Date', 'Code', 'Name', 'TradeVolume', 'TradeValue', 'OpeningPrice', 'HighestPrice', 'LowestPrice', 'ClosingPrice', 'Change', 'Transaction']
+2026-12-31 07:43:54,656 INFO [margin] 寫入 1321 筆
+2026-12-31 07:43:54,657 INFO 擷取：總經指標
+2026-12-31 07:43:54,705 INFO [price_volume] 寫入 980 筆
+2026-12-31 07:43:54,706 INFO 擷取：重大訊息
+2026-12-31 07:43:54,706 INFO   [price_volume] 完成 980 筆
+2026-12-31 07:43:54,706 INFO   [institutional] 完成 0 筆
+2026-12-31 07:43:54,706 INFO   [margin] 完成 1321 筆
+2026-12-31 07:43:55,366 INFO [chip_broker] 寫入 0 筆
+2026-12-31 07:43:55,367 INFO   [chip_broker] 完成 0 筆
+2026-12-31 07:43:56,000 INFO [macro] VIX=16.82 USD/TWD=33.066 SOX=-1.49%
+2026-12-31 07:43:56,361 INFO [financials] PER/PBR 原始欄位：['Date', 'Code', 'Name', 'ClosePrice', 'DividendYield', 'DividendYear', 'PEratio', 'PBratio', 'FiscalYearQuarter']
+2026-12-31 07:43:56,368 INFO [financials] PER/PBR 寫入 1091 筆
+2026-12-31 07:43:58,827 INFO [financials] 共寫入 1091 筆
+2026-12-31 07:43:58,828 INFO   [financials] 完成 1091 筆
+2026-12-31 07:43:58,828 INFO   [macro] 完成 1 筆
+2026-12-31 07:44:24,933 ERROR [announcements] 失敗：HTTPSConnectionPool(host='mops.twse.com.tw', port=443): Max retries exceeded with url: /mops/web/t05sr01 (Caused by ConnectTimeoutError(<HTTPSConnection(host='mops.twse.com.tw', port=443) at 0x7f2349e78790>, 'Connection to mops.twse.com.tw timed out. (connect timeout=30)'))
+2026-12-31 07:44:24,933 INFO   [announcements] 完成 0 筆
+2026-12-31 07:44:24,933 INFO 啟動主分析引擎 v6（五維 + 飆股基因 + 進階技術 + 產業鏈 + 自我學習）
+2026-12-31 07:44:24,945 INFO 主分析引擎 v6 啟動
+2026-12-31 07:44:24,955 INFO [Scorer] 模式=full 天數=106 α=0.60 β=0.40
+2026-12-31 07:44:24,956 INFO [Scorer] 自適應權重：{'fundamental': 0.35, 'technical': 0.25, 'chip': 0.25, 'macro': 0.1, 'news': 0.05, 'flying': 0.0, 'advanced': 0.0}
+2026-12-31 07:44:24,957 INFO 今日有效個股：980 支
+2026-12-31 07:44:24,958 INFO 取得國際連動與 Fed 週期資料...
+2026-12-31 07:44:30,098 INFO [IndustryChain] 國際AI連動：AI族群偏空 多:0 空:5
+2026-12-31 07:44:30,099 INFO 國際AI情緒：AI族群偏空 Fed分數：5.0
+2026-12-31 07:44:31,316 WARNING [FlyingStock] 1203 計算失敗：float division by zero
+2026-12-31 07:44:31,390 WARNING [FlyingStock] 1225 計算失敗：float division by zero
+2026-12-31 07:44:31,691 WARNING [FlyingStock] 1341 計算失敗：float division by zero
+2026-12-31 07:44:31,736 WARNING [FlyingStock] 1413 計算失敗：float division by zero
+2026-12-31 07:44:31,772 WARNING [FlyingStock] 1418 計算失敗：float division by zero
+2026-12-31 07:44:31,789 WARNING [FlyingStock] 1423 計算失敗：float division by zero
+2026-12-31 07:44:31,816 WARNING [FlyingStock] 1435 計算失敗：float division by zero
+2026-12-31 07:44:31,843 WARNING [FlyingStock] 1438 計算失敗：float division by zero
+2026-12-31 07:44:31,870 WARNING [FlyingStock] 1441 計算失敗：float division by zero
+2026-12-31 07:44:31,889 WARNING [FlyingStock] 1443 計算失敗：float division by zero
+2026-12-31 07:44:31,964 WARNING [FlyingStock] 1453 計算失敗：float division by zero
+2026-12-31 07:44:31,973 WARNING [FlyingStock] 1454 計算失敗：float division by zero
+2026-12-31 07:44:32,004 INFO   進度 200/980
+2026-12-31 07:44:32,215 WARNING [FlyingStock] 1516 計算失敗：float division by zero
+2026-12-31 07:44:32,269 WARNING [FlyingStock] 1525 計算失敗：float division by zero
+2026-12-31 07:44:32,377 WARNING [FlyingStock] 1538 計算失敗：float division by zero
+2026-12-31 07:44:32,458 WARNING [FlyingStock] 1583 計算失敗：float division by zero
+2026-12-31 07:44:32,770 WARNING [FlyingStock] 1725 計算失敗：float division by zero
+2026-12-31 07:44:32,779 WARNING [FlyingStock] 1726 計算失敗：float division by zero
+2026-12-31 07:44:33,203 WARNING [FlyingStock] 2024 計算失敗：float division by zero
+2026-12-31 07:44:33,759 WARNING [FlyingStock] 2321 計算失敗：float division by zero
+2026-12-31 07:44:33,879 INFO   進度 400/980
+2026-12-31 07:44:34,393 WARNING [FlyingStock] 2424 計算失敗：float division by zero
+2026-12-31 07:44:35,481 WARNING [FlyingStock] 2712 計算失敗：float division by zero
+2026-12-31 07:44:35,757 INFO   進度 600/980
+2026-12-31 07:44:35,867 WARNING [FlyingStock] 2910 計算失敗：float division by zero
+2026-12-31 07:44:37,399 WARNING [FlyingStock] 4190 計算失敗：float division by zero
+2026-12-31 07:44:37,626 WARNING [FlyingStock] 4572 計算失敗：float division by zero
+2026-12-31 07:44:37,647 INFO   進度 800/980
+2026-12-31 07:44:37,884 WARNING [FlyingStock] 4930 計算失敗：float division by zero
+2026-12-31 07:44:37,930 WARNING [FlyingStock] 4943 計算失敗：float division by zero
+2026-12-31 07:44:38,055 WARNING [FlyingStock] 4999 計算失敗：float division by zero
+2026-12-31 07:44:38,329 WARNING [FlyingStock] 5533 計算失敗：float division by zero
+2026-12-31 07:44:38,423 WARNING [FlyingStock] 5906 計算失敗：float division by zero
+2026-12-31 07:44:38,571 WARNING [FlyingStock] 7760 計算失敗：float division by zero
+2026-12-31 07:44:39,088 WARNING [FlyingStock] 8367 計算失敗：float division by zero
+2026-12-31 07:44:39,269 WARNING [FlyingStock] 8482 計算失敗：float division by zero
+2026-12-31 07:44:39,390 INFO [SelfLearning] 開始自我學習流程
+2026-12-31 07:44:39,395 INFO [SelfLearning] 回測完成：勝率=0.0% （0/0）
+2026-12-31 07:44:39,395 INFO [SelfLearning] 歷史資料不足10筆，跳過權重更新
+2026-12-31 07:44:39,397 INFO [SelfLearning] 記錄 10 筆今日預測
+2026-12-31 07:44:39,397 INFO [SelfLearning] 完成｜當前權重：{'fundamental': 0.35, 'technical': 0.25, 'chip': 0.25, 'macro': 0.1, 'news': 0.05, 'flying': 0.0, 'advanced': 0.0}
+2026-12-31 07:44:39,397 INFO 分析完成｜第一名：00875 （49.3分）｜飆股：7支｜自適應權重已更新
+2026-12-31 07:44:39,397 INFO 執行十大推薦深度分析（8大模組 + Gemini AI）...
+2026-12-31 07:44:39,399 ERROR 深度分析失敗：cannot import name 'run_deep_analysis_top10' from 'engine.deep_analysis' (/home/runner/work/twstock-analysis/twstock-analysis/engine/deep_analysis.py)
+2026-12-31 07:44:39,402 INFO HTML 報告已產出
+2026-12-31 07:44:39,427 INFO [Portfolio] 結果回寫完成
+2026-12-31 07:44:40,054 ERROR [notifier] Email 發送失敗：Connection unexpectedly closed
+2026-12-31 07:44:40,054 INFO [notifier] HTML 報告已儲存
+2026-12-31 07:44:40,055 INFO 
+=======================================================
+  今日分析摘要
+=======================================================
+  市場狀態：震盪
+  總經分數：62/100
+  AI情緒：AI族群偏空
+  強力飆股訊號：0 支
+  過熱警告：0 支
+  昨日推薦勝率：0% （0/0）
+  當前自適應權重：
+    fundamental：35.0%
+    technical：25.0%
+    chip：25.0%
+    macro：10.0%
+    news：5.0%
+    flying：0.0%
+    advanced：0.0%
+=======================================================
+2026-12-31 07:44:40,055 INFO 全部完成！v6.0
+2026-12-31 07:44:40,055 INFO =======================================================
